@@ -6,8 +6,6 @@ Predicts which **seal species** (family Phocidae) was sighted from **where and w
  
 📊 **Dashboard:** [Tableau Public](https://public.tableau.com/app/profile/sebastian.perez5262/viz/BigDataAssignment_17939375584560/Dashboard1)
  
-![Tableau dashboard](images/dashboard.png)
- 
 ---
  
 ## Highlights
